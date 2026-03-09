@@ -1,0 +1,15 @@
+expr: int_LAMBDA int_1
+int_1: int_VAR int_2
+int_2: int_POINT expr
+int_LAMBDA: LAMBDA
+int_VAR: VAR
+int_POINT: POINT
+expr: int_LPAREN int_3
+int_3: expr int_RPAREN
+int_LPAREN: LPAREN
+int_RPAREN: RPAREN
+expr: expr int_4
+int_4: int_OP expr
+int_OP: OP
+expr: VAR
+expr: NUMBER
